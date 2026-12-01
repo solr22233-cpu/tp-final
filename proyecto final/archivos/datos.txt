@@ -1,0 +1,1 @@
+Notas|Notas Finales|Nombre,Apellido,Materia,Nota PP,Nota SP,Nota final|Juan:Perez,Matematica,4.0,6.0,4.0|Celeste:Rodriguez,Ingles 1,6.0,7.0,7.0|Pedro:Suarez,Programacion,4.0,4.0,4.0
